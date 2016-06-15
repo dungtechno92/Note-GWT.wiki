@@ -1,0 +1,1 @@
+-  2 uibinder không thể extend nhau trực tiếp và phải tạo layout chứa các thuộc tính trong uibinder cha.Nhưng kể cả khi tạo layout thì datepicker và suggestbox không thể dùng được. Muốn sử dụng phải thì cha phải là 1 class java chứ không phải là uibinder
